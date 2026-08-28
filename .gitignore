@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and secrets
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+
+# AI model files
+*.pt
+*.pth
+
+# Large data files
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# System files
+.DS_Store
+Thumbs.db
